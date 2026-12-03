@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://synnov7m2oo5"]
+
+[ext_resource type="Script" uid="uid://j0pqhjdpedu7" path="res://scripts/Main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/Board.tscn" id="2_board"]
+[ext_resource type="PackedScene" path="res://scenes/Knight.tscn" id="3_knight"]
+
+[node name="Main" type="Node3D" unique_id=1514779950]
+script = ExtResource("1_main")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1792137299]
+transform = Transform3D(-0.04962751, -0.68098587, 0.7306127, 0.8149871, -0.45047227, -0.36451498, 0.5773503, 0.57734996, 0.57735056, 13, 13, 13)
+current = true
+fov = 60.0
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1067228368]
+transform = Transform3D(0.866025, 0, 0.5, 0.409576, 0.573576, -0.709406, -0.286788, 0.819152, 0.496732, 0, 12, 0)
+
+[node name="Board" parent="." unique_id=1756153413 instance=ExtResource("2_board")]
+
+[node name="Knight" parent="." unique_id=486234371 instance=ExtResource("3_knight")]

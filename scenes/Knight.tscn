@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://17yagdc4sxv4"]
+
+[ext_resource type="Script" uid="uid://dpl80w2fi7461" path="res://scripts/Knight.gd" id="1_knight"]
+[ext_resource type="PackedScene" uid="uid://tf20oicuyug7" path="res://assets/3d/ivory-chess-knight.glb" id="2_2c1kk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_knight"]
+albedo_color = Color(0.95, 0.75, 0.2, 1)
+metallic = 0.3
+roughness = 0.35
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_knight"]
+top_radius = 0.4
+bottom_radius = 0.4
+height = 1.0
+
+[node name="Knight" type="Node3D" unique_id=686252507]
+script = ExtResource("1_knight")
+
+[node name="ivory-chess-knight" parent="." unique_id=415444930 instance=ExtResource("2_2c1kk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43051797, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=848339160]
+visible = false
+material_override = SubResource("StandardMaterial3D_knight")
+mesh = SubResource("CylinderMesh_knight")

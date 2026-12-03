@@ -1,0 +1,660 @@
+[gd_scene format=3 uid="uid://ca5gpeqh7m6n1"]
+
+[ext_resource type="Script" uid="uid://b7k3jertwta8l" path="res://scripts/Tile.gd" id="1_tile"]
+[ext_resource type="Script" uid="uid://d6h8k2m4n9p1q" path="res://scripts/Board.gd" id="2_board"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_black"]
+albedo_color = Color(0.05, 0.05, 0.05, 1)
+roughness = 0.9
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_tile"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_red"]
+albedo_color = Color(0.8, 0.1, 0.1, 1)
+roughness = 0.9
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tile"]
+size = Vector3(2, 0.01, 2)
+
+[node name="Board" type="Node3D" unique_id=446413229]
+script = ExtResource("2_board")
+
+[node name="Tile_00" type="Area3D" parent="." unique_id=1992527030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_00" unique_id=1735602323]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_00" unique_id=9000000000]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_01" type="Area3D" parent="." unique_id=1618461621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_01" unique_id=38399723]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_01" unique_id=9000000001]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_02" type="Area3D" parent="." unique_id=435311737]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_02" unique_id=1412506577]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_02" unique_id=9000000002]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_03" type="Area3D" parent="." unique_id=500570533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_03" unique_id=2122810930]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_03" unique_id=9000000003]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_04" type="Area3D" parent="." unique_id=351450209]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_04" unique_id=1174767900]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_04" unique_id=9000000004]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_05" type="Area3D" parent="." unique_id=899959041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_05" unique_id=937391394]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_05" unique_id=9000000005]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_06" type="Area3D" parent="." unique_id=285926776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_06" unique_id=1887393943]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_06" unique_id=9000000006]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_07" type="Area3D" parent="." unique_id=1721670587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_07" unique_id=58163751]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_07" unique_id=9000000007]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_08" type="Area3D" parent="." unique_id=336472345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_08" unique_id=1858435162]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_08" unique_id=9000000008]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_09" type="Area3D" parent="." unique_id=1493502118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_09" unique_id=388670463]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_09" unique_id=9000000009]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_10" type="Area3D" parent="." unique_id=1120886178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_10" unique_id=888857762]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_10" unique_id=9000000010]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_11" type="Area3D" parent="." unique_id=1617210520]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_11" unique_id=424481237]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_11" unique_id=9000000011]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_12" type="Area3D" parent="." unique_id=1282158030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_12" unique_id=1155370340]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_12" unique_id=9000000012]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_13" type="Area3D" parent="." unique_id=2001143151]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_13" unique_id=1683390302]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_13" unique_id=9000000013]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_14" type="Area3D" parent="." unique_id=1153159544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_14" unique_id=1303623703]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_14" unique_id=9000000014]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_15" type="Area3D" parent="." unique_id=1835258931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_15" unique_id=1334447933]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_15" unique_id=9000000015]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_16" type="Area3D" parent="." unique_id=975923136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_16" unique_id=1069305836]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_16" unique_id=9000000016]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_17" type="Area3D" parent="." unique_id=1304511946]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_17" unique_id=1439542045]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_17" unique_id=9000000017]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_18" type="Area3D" parent="." unique_id=2128061208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_18" unique_id=1734268445]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_18" unique_id=9000000018]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_19" type="Area3D" parent="." unique_id=1998236845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_19" unique_id=1150292986]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_19" unique_id=9000000019]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_20" type="Area3D" parent="." unique_id=99237299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_20" unique_id=1264738146]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_20" unique_id=9000000020]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_21" type="Area3D" parent="." unique_id=836485174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_21" unique_id=2036978763]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_21" unique_id=9000000021]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_22" type="Area3D" parent="." unique_id=748608767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_22" unique_id=1193150177]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_22" unique_id=9000000022]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_23" type="Area3D" parent="." unique_id=642479134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_23" unique_id=23563063]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_23" unique_id=9000000023]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_24" type="Area3D" parent="." unique_id=492221164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_24" unique_id=516757970]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_24" unique_id=9000000024]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_25" type="Area3D" parent="." unique_id=953592733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_25" unique_id=1473110175]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_25" unique_id=9000000025]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_26" type="Area3D" parent="." unique_id=725866757]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_26" unique_id=906539540]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_26" unique_id=9000000026]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_27" type="Area3D" parent="." unique_id=549235239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_27" unique_id=951800078]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_27" unique_id=9000000027]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_28" type="Area3D" parent="." unique_id=812914006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_28" unique_id=999633601]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_28" unique_id=9000000028]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_29" type="Area3D" parent="." unique_id=388581493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_29" unique_id=82639138]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_29" unique_id=9000000029]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_30" type="Area3D" parent="." unique_id=1114239155]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_30" unique_id=1997538253]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_30" unique_id=9000000030]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_31" type="Area3D" parent="." unique_id=961565032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_31" unique_id=202462364]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_31" unique_id=9000000031]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_32" type="Area3D" parent="." unique_id=44400768]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_32" unique_id=1495447916]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_32" unique_id=9000000032]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_33" type="Area3D" parent="." unique_id=1620025837]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_33" unique_id=1563216451]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_33" unique_id=9000000033]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_34" type="Area3D" parent="." unique_id=2005425303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_34" unique_id=969614666]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_34" unique_id=9000000034]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_35" type="Area3D" parent="." unique_id=1096757864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_35" unique_id=1640578915]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_35" unique_id=9000000035]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_36" type="Area3D" parent="." unique_id=419068969]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_36" unique_id=1039093944]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_36" unique_id=9000000036]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_37" type="Area3D" parent="." unique_id=633738778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_37" unique_id=1870509624]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_37" unique_id=9000000037]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_38" type="Area3D" parent="." unique_id=2089811067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_38" unique_id=1935060337]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_38" unique_id=9000000038]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_39" type="Area3D" parent="." unique_id=1118639234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 1)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_39" unique_id=1474231020]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_39" unique_id=9000000039]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_40" type="Area3D" parent="." unique_id=579062968]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_40" unique_id=1989737249]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_40" unique_id=9000000040]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_41" type="Area3D" parent="." unique_id=1086885371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_41" unique_id=599594403]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_41" unique_id=9000000041]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_42" type="Area3D" parent="." unique_id=910940888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_42" unique_id=238342388]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_42" unique_id=9000000042]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_43" type="Area3D" parent="." unique_id=1496207084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_43" unique_id=2061291639]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_43" unique_id=9000000043]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_44" type="Area3D" parent="." unique_id=1705670626]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_44" unique_id=1217111800]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_44" unique_id=9000000044]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_45" type="Area3D" parent="." unique_id=1555108959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_45" unique_id=1837158766]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_45" unique_id=9000000045]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_46" type="Area3D" parent="." unique_id=867734529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_46" unique_id=810948574]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_46" unique_id=9000000046]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_47" type="Area3D" parent="." unique_id=1484195197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 3)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_47" unique_id=1879453758]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_47" unique_id=9000000047]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_48" type="Area3D" parent="." unique_id=993852477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_48" unique_id=15076640]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_48" unique_id=9000000048]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_49" type="Area3D" parent="." unique_id=977749848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_49" unique_id=903281213]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_49" unique_id=9000000049]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_50" type="Area3D" parent="." unique_id=668320617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_50" unique_id=1571050866]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_50" unique_id=9000000050]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_51" type="Area3D" parent="." unique_id=867143830]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_51" unique_id=2050546624]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_51" unique_id=9000000051]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_52" type="Area3D" parent="." unique_id=687211293]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_52" unique_id=1297819446]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_52" unique_id=9000000052]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_53" type="Area3D" parent="." unique_id=1261933877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_53" unique_id=1333463924]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_53" unique_id=9000000053]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_54" type="Area3D" parent="." unique_id=795235349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_54" unique_id=601339037]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_54" unique_id=9000000054]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_55" type="Area3D" parent="." unique_id=1883527286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 5)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_55" unique_id=786144012]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_55" unique_id=9000000055]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_56" type="Area3D" parent="." unique_id=1887342521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_56" unique_id=1512968044]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_56" unique_id=9000000056]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_57" type="Area3D" parent="." unique_id=1984701152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_57" unique_id=340005775]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_57" unique_id=9000000057]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_58" type="Area3D" parent="." unique_id=836067485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_58" unique_id=56231504]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_58" unique_id=9000000058]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_59" type="Area3D" parent="." unique_id=1979966453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_59" unique_id=538414898]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_59" unique_id=9000000059]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_60" type="Area3D" parent="." unique_id=396420208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_60" unique_id=1739240981]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_60" unique_id=9000000060]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_61" type="Area3D" parent="." unique_id=2118791919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_61" unique_id=994750333]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_61" unique_id=9000000061]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_62" type="Area3D" parent="." unique_id=1873009269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_62" unique_id=1133263007]
+material_override = SubResource("StandardMaterial3D_red")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_62" unique_id=9000000062]
+shape = SubResource("BoxShape3D_tile")
+
+[node name="Tile_63" type="Area3D" parent="." unique_id=1484343726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 7)
+script = ExtResource("1_tile")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Tile_63" unique_id=1325723857]
+material_override = SubResource("StandardMaterial3D_black")
+mesh = SubResource("PlaneMesh_tile")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile_63" unique_id=9000000063]
+shape = SubResource("BoxShape3D_tile")
