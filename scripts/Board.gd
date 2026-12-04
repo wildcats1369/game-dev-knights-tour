@@ -1,20 +1,39 @@
 extends Node3D
-## The 8x8 grid. The 64 tiles are placed in Board.tscn so they are visible in the editor.
+
+## The 8x8 grid. Each square is an instance of either RedTile or BlackTile —
+## inherited scenes of the base Tile, so red and black reuse the exact same
+## Tile.tscn / Tile.gd with only the colour differing.
 
 const BOARD_SIZE := 8
 const TILE_SIZE := 2.0
 
-var tiles: Array = []
+@export var red_tile_scene: PackedScene
+@export var black_tile_scene: PackedScene
+
+var tiles: Array[Tile] = []
 
 var _by_position := {}
 
 
 func _ready() -> void:
+	# Remove any tiles placed in Board.tscn so code-generated ones are not doubled.
 	for child in get_children():
 		if child is Area3D:
-			child.board_position = world_to_board(child.position)
-			tiles.append(child)
-			_by_position[child.board_position] = child
+			child.queue_free()
+
+	for y in range(BOARD_SIZE):
+		for x in range(BOARD_SIZE):
+			var tile_scene: PackedScene
+			if (x + y) % 2 == 0:
+				tile_scene = black_tile_scene
+			else:
+				tile_scene = red_tile_scene
+			var tile := tile_scene.instantiate()
+			tile.position = world_position_of(Vector2i(x, y))
+			tile.board_position = Vector2i(x, y)
+			add_child(tile)
+			tiles.append(tile)
+			_by_position[Vector2i(x, y)] = tile
 
 
 ## Convert board coordinates to the centre of that tile in world space.
@@ -37,7 +56,7 @@ func world_to_board(world_position: Vector3) -> Vector2i:
 
 
 ## Return the tile at `board_position`, or null when out of bounds.
-func tile_at(board_position: Vector2i) -> Node:
+func tile_at(board_position: Vector2i) -> Tile:
 	return _by_position.get(board_position)
 
 

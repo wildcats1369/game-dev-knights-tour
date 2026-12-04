@@ -28,7 +28,7 @@ A simple 3‑D chess‑board game where the player clicks any square to place a 
 | **Animation** | Smooth tween per move, **0.5 s** duration, `Tween.TRANS_SINE` with `Ease IN_OUT`. |
 | **Trail marking** | When the knight lands on a tile, the tile’s material changes to a greenish colour (`Color(0.3,0.8,0.3)`). |
 | **Camera** | Simple static camera positioned to view the board from an angle that shows the 3‑D depth. |
-| **Project structure** | `scenes/` (Main.tscn, Board.tscn, Tile.tscn, Knight.tscn) and `scripts/` (Main.gd, Board.gd, Tile.gd, Knight.gd). |
+| **Project structure** | `scenes/` (Main.tscn, Board.tscn, tile.tscn, red_tile.tscn, black_tile.tscn, Knight.tscn) and `scripts/` (Main.gd, Board.gd, tile.gd, Knight.gd), with reusable tile materials in `materials/`. |
 | **Running** | Open `project.godot` in Godot, press **Play** (F5). |
 
 ## Camera Rules
@@ -62,13 +62,18 @@ knight-test/
 ├── scenes/
 │   ├── Main.tscn       # Root scene: camera, board instance, input handling
 │   ├── Board.tscn      # 8×8 grid of Tile instances
-│   ├── Tile.tscn       # Single square (MeshInstance3D with PlaneMesh)
+│   ├── tile.tscn       # Base Tile: Area3D + PlaneMesh, class_name Tile
+│   ├── red_tile.tscn   # Red variant inheriting tile.tscn
+│   ├── black_tile.tscn # Black variant inheriting tile.tscn
 │   └── Knight.tscn     # Knight piece (MeshInstance3D with CylinderMesh)
 ├── scripts/
 │   ├── Main.gd         # Game entry: click → raycast → start tour
 │   ├── Board.gd        # Board setup, tile references, tour coordination
-│   ├── Tile.gd         # Tile visual state (material change on visit)
+│   ├── tile.gd         # Tile visual state (class_name Tile, material change on visit)
 │   └── Knight.gd       # Knight movement, Warnsdorff tour, tween animation
+├── materials/
+│   ├── red_tile_material.tres   # Reusable red tile material
+│   └── black_tile_material.tres # Reusable black tile material
 └── addons/
     └── godot_mcp/      # Godot MCP plugin for editor integration
 ```

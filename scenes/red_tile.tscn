@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d0je8e7suwer8"]
+
+[ext_resource type="PackedScene" path="res://scenes/tile.tscn" id="1_tile_base"]
+
+[node name="Tile" unique_id=1180399159 instance=ExtResource("1_tile_base")]
+tile_color = Color(0.65, 0, 0, 1)

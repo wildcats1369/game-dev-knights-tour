@@ -23,13 +23,18 @@ the editor before you press Play.
 scenes/
   Main.tscn    Main scene: camera, light, board and knight
   Board.tscn   The 8x8 grid
-  Tile.tscn    A single square (Area3D + PlaneMesh)
+  tile.tscn    Base tile (Area3D + PlaneMesh, class_name Tile)
+  red_tile.tscn  Red variant inheriting tile.tscn
+  black_tile.tscn Black variant inheriting tile.tscn
   Knight.tscn  The knight piece (placeholder cylinder)
 scripts/
   Main.gd      Input, tour solving, animation loop
   Board.gd     Builds the grid, board <-> world conversions
-  Tile.gd      Per-tile colour and green trail marking
+  tile.gd      Base tile logic: colour, hover highlight, green trail
   Knight.gd    Cylinder placeholder and the hopping tween
+materials/
+  red_tile_material.tres   Reusable red tile material
+  black_tile_material.tres Reusable black tile material
 ```
 
 ## How it works
